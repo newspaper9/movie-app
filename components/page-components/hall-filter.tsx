@@ -11,7 +11,7 @@ type Props = {
 
 export function HallFilter({ value, onChange }: Props) {
   return (
-    <div className="flex flex-wrap gap-2">
+    <div className="flex  flex-wrap gap-2">
       {HALLS.map((h) => (
         <Button
           key={h}

@@ -62,7 +62,7 @@ export function FeaturedMovie({ movie: featured }: { movie: any }) {
         <p className="line-clamp-3 max-w-xl text-white/80">{featured.overview}</p>
 
         <div className="flex flex-wrap gap-3">
-          <Link href={`/movie/${featured.id}`} className={cn(buttonVariants({ size: "lg" }), "bg-red-900 px-6 text-white hover:bg-red-950")}>
+          <Link href={`/movie/${featured.id}`} className={cn(buttonVariants({ size: "lg" }), "bg-red-900 px-6  text-white hover:bg-red-950")}>
             <Armchair size={18} aria-hidden="true" />
             Get tickets
             <ArrowRight size={16} aria-hidden="true" />

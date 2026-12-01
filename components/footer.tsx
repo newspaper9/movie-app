@@ -1,6 +1,6 @@
 export function Footer() {
   return (
-    <footer className="border-t py-6 text-center text-sm text-muted-foreground">
+    <footer className="bmx-auto mt-20 flex max-w-7xl flex-wrap items-center justify-between gap-4 border-t px-6 py-8 text-xs text-muted-foreground">
       © 2026 Box Office. Made for the big screen.
     </footer>
   );
